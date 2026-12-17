@@ -88,4 +88,4 @@ Avaliações do [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggl
 
 ---
 
-Feito por **[João Kennedy Gama](https://www.linkedin.com/in/jo%C3%A3o-kennedy-gama/)**
+Feito por **[João Kennedy Gama](https://www.linkedin.com/in/kennedygama/)**
